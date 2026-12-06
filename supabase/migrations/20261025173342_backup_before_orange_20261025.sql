@@ -1,0 +1,14 @@
+create schema if not exists backup_20261025;
+revoke all on schema backup_20261025 from anon, authenticated;
+create table backup_20261025.config as select * from public.config;
+create table backup_20261025.skill_versions as select * from public.skill_versions;
+create table backup_20261025.runs as select * from public.runs;
+create table backup_20261025.signals as select * from public.signals;
+create table backup_20261025.price_bars as select * from public.price_bars;
+create table backup_20261025.positions as select * from public.positions;
+create table backup_20261025.events as select * from public.events;
+create table backup_20261025.marks as select * from public.marks;
+create table backup_20261025.reviews as select * from public.reviews;
+create table backup_20261025.signal_exclusions as select * from public.signal_exclusions;
+create table backup_20261025.signal_rationale as select * from public.signal_rationale;
+create table backup_20261025.trade_reviews as select * from public.trade_reviews;;
